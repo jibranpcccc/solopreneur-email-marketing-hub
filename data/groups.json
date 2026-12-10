@@ -1,5 +1,24 @@
 [
   {
+    "id": "solopreneur-email-marketing-hub-reddit-17",
+    "title": "r/webdev SaaS Architecture Hub",
+    "platform": "Reddit",
+    "category": "Web Development",
+    "memberCount": "2,200,000+ members",
+    "description": "Frontend, backend, deployment architectures, database optimizations, and web app best practices.",
+    "joinUrl": "https://www.reddit.com/r/webdev/",
+    "tags": [
+      "webdev",
+      "architecture",
+      "software",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "solopreneur-email-marketing-hub-telegram-16",
     "title": "Bloomberg Business & SaaS Pulse",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -644,24 +663,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "solopreneur-email-marketing-hub-reddit-17",
-    "title": "r/webdev SaaS Architecture Hub",
-    "platform": "Reddit",
-    "category": "Web Development",
-    "memberCount": "2,200,000+ members",
-    "description": "Frontend, backend, deployment architectures, database optimizations, and web app best practices.",
-    "joinUrl": "https://www.reddit.com/r/webdev/",
-    "tags": [
-      "webdev",
-      "architecture",
-      "software",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "solopreneur-email-marketing-hub-discord-18",
