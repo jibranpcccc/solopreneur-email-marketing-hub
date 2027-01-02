@@ -1,5 +1,24 @@
 [
   {
+    "id": "solopreneur-email-marketing-hub-reddit-26",
+    "title": "r/javascript Modern Fullstack Hub",
+    "platform": "Reddit",
+    "category": "JavaScript",
+    "memberCount": "2,400,000+ members",
+    "description": "JavaScript language features, Node.js runtime performance, and ecosystem tooling discussions.",
+    "joinUrl": "https://www.reddit.com/r/javascript/",
+    "tags": [
+      "javascript",
+      "nodejs",
+      "fullstack",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "solopreneur-email-marketing-hub-reddit-25",
     "title": "r/golang High Performance APIs",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -815,24 +834,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "solopreneur-email-marketing-hub-reddit-26",
-    "title": "r/javascript Modern Fullstack Hub",
-    "platform": "Reddit",
-    "category": "JavaScript",
-    "memberCount": "2,400,000+ members",
-    "description": "JavaScript language features, Node.js runtime performance, and ecosystem tooling discussions.",
-    "joinUrl": "https://www.reddit.com/r/javascript/",
-    "tags": [
-      "javascript",
-      "nodejs",
-      "fullstack",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "solopreneur-email-marketing-hub-reddit-27",
